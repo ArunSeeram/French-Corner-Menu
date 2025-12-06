@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle background -->
+  <circle cx="100" cy="100" r="95" fill="#C41D1D" stroke="#F7C444" stroke-width="8"/>
+
+  <!-- Outer decorative circles -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#F7C444" stroke-width="4" stroke-dasharray="5,5" opacity="0.5"/>
+
+  <!-- Pizza slice -->
+  <path d="M 100 50 L 140 140 L 100 130 Z" fill="#F7C444" stroke="#C41D1D" stroke-width="4"/>
+  <circle cx="115" cy="100" r="5" fill="#C41D1D"/>
+  <circle cx="125" cy="115" r="5" fill="#C41D1D"/>
+
+  <!-- Burger -->
+  <rect x="40" y="90" width="50" height="25" rx="8" fill="#F7C444" stroke="#C41D1D" stroke-width="4"/>
+  <rect x="42" y="95" width="46" height="6" fill="#C41D1D"/>
+  <rect x="42" y="105" width="46" height="3" fill="none" stroke="#C41D1D" stroke-width="2"/>
+
+  <!-- French text banner -->
+  <rect x="55" y="145" width="90" height="25" rx="6" fill="#F7C444" stroke="#C41D1D" stroke-width="3"/>
+  <text x="100" y="163" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#C41D1D" text-anchor="middle">
+    FRENCH
+  </text>
+</svg>
